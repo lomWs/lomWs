@@ -1,7 +1,7 @@
 <h1 align="center">I'm Roberto 🚀</h1>
 
 <h3 align="center">
-Bachelor's Student in Computer Engineering • Robotics & Automation Engineering
+Bachelor's  in Computer Engineering • MSc Student Robotics & Automation Engineering
 </h3>
 
 <p align="center">
